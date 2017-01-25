@@ -1,3 +1,3 @@
 Welcome to the dockerCRE wiki!
 
-* [[Wiki Page LinkCollection]]
+* [[LinkCollection]]
