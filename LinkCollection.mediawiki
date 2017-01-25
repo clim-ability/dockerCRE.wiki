@@ -1,0 +1,2 @@
+* http://www.google.com[This is Google]
+* http://www.google.com[This also]
